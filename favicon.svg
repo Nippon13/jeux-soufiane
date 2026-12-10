@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" shape-rendering="crispEdges" role="img" aria-label="Robot pixel violet">
+  <rect width="16" height="16" rx="3" fill="#0b0a14"/>
+  <rect x="7" y="1" width="2" height="1" fill="#e9d5ff"/>
+  <rect x="7" y="2" width="2" height="2" fill="#a855f7"/>
+  <rect x="2" y="4" width="12" height="8" rx="1" fill="#8b5cf6"/>
+  <rect x="3" y="5" width="10" height="6" fill="#140f26"/>
+  <rect x="5" y="6" width="2" height="2" fill="#f5f3ff"/>
+  <rect x="9" y="6" width="2" height="2" fill="#f5f3ff"/>
+  <rect x="6" y="9" width="4" height="1" fill="#c084fc"/>
+  <rect x="0" y="6" width="2" height="3" fill="#7c3aed"/>
+  <rect x="14" y="6" width="2" height="3" fill="#7c3aed"/>
+</svg>
