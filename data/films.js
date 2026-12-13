@@ -1,0 +1,145 @@
+/* ============================================================
+   MES FILMS & SÉRIES — ajoute / modifie simplement des lignes ici.
+
+   theme  : "polar" | "finance" | "histoire" | "divert" | "yakuza" | "anime" | "series"
+   kind   : "film" | "serie" | "anime"
+   status : "avoir" | "encours" | "vu"
+   by     : réalisateur (film) ou créateur (série)
+   img    : facultatif → URL d'affiche (portrait 2:3), sinon vignette générée
+   note   : facultatif → 1 à 10
+   info   : facultatif → texte libre affiché en petit (ex. "Snowden")
+   ============================================================ */
+window.FILMS = [
+
+  /* ================= POLAR & GANGSTER ================= */
+  { title:"Gangster", year:"", by:"", theme:"polar", kind:"film", status:"avoir" },
+  { title:"Athena", year:2022, by:"Romain Gavras", theme:"polar", kind:"film", status:"avoir" },
+  { title:"BAC Nord", year:2020, by:"Cédric Jimenez", theme:"polar", kind:"film", status:"avoir" },
+  { title:"Les Lyonnais", year:2011, by:"Olivier Marchal", theme:"polar", kind:"film", status:"avoir" },
+  { title:"Heat", year:1995, by:"Michael Mann", theme:"polar", kind:"film", status:"avoir" },
+  { title:"Il était une fois dans le Bronx", year:1993, by:"Robert De Niro", theme:"polar", kind:"film", status:"avoir" },
+  { title:"Menace II Society", year:1993, by:"Allen & Albert Hughes", theme:"polar", kind:"film", status:"avoir" },
+  { title:"Mean Streets", year:1973, by:"Martin Scorsese", theme:"polar", kind:"film", status:"avoir" },
+  { title:"Les Incorruptibles", year:1987, by:"Brian De Palma", theme:"polar", kind:"film", status:"avoir" },
+  { title:"Les Affranchis", year:1990, by:"Martin Scorsese", theme:"polar", kind:"film", status:"avoir" },
+  { title:"Un après-midi de chien", year:1975, by:"Sidney Lumet", theme:"polar", kind:"film", status:"avoir" },
+  { title:"Scarface", year:1983, by:"Brian De Palma", theme:"polar", kind:"film", status:"avoir" },
+  { title:"Donnie Brasco", year:1997, by:"Mike Newell", theme:"polar", kind:"film", status:"avoir" },
+  { title:"Ocean's Eleven", year:2001, by:"Steven Soderbergh", theme:"polar", kind:"film", status:"avoir" },
+  { title:"Ocean's Twelve", year:2004, by:"Steven Soderbergh", theme:"polar", kind:"film", status:"avoir" },
+  { title:"Ocean's Thirteen", year:2007, by:"Steven Soderbergh", theme:"polar", kind:"film", status:"avoir" },
+  { title:"Réussir ou mourir", year:2005, by:"Craig Brewer", theme:"polar", kind:"film", status:"avoir" },
+  { title:"8 Mile", year:2002, by:"Curtis Hanson", theme:"polar", kind:"film", status:"avoir" },
+  { title:"Colors", year:1988, by:"Dennis Hopper", theme:"polar", kind:"film", status:"avoir" },
+  { title:"Ronin", year:1998, by:"John Frankenheimer", theme:"polar", kind:"film", status:"avoir" },
+  { title:"Boiling Point", year:1990, by:"Takeshi Kitano", theme:"polar", kind:"film", status:"avoir" },
+  { title:"White Boy Rick", year:2018, by:"Yann Demange", theme:"polar", kind:"film", status:"avoir" },
+  { title:"American Me", year:1992, by:"Edward James Olmos", theme:"polar", kind:"film", status:"avoir" },
+  { title:"Les Princes de la Ville", year:1993, by:"Taylor Hackford", theme:"polar", kind:"film", status:"avoir" },
+  { title:"La Mentale", year:2002, by:"Manuel Boursinhac", theme:"polar", kind:"film", status:"avoir" },
+  { title:"Pusher", year:1996, by:"Nicolas Winding Refn", theme:"polar", kind:"film", status:"avoir" },
+  { title:"Shottas", year:2002, by:"Cess Silvera", theme:"polar", kind:"film", status:"avoir" },
+  { title:"Reservoir Dogs", year:1992, by:"Quentin Tarantino", theme:"polar", kind:"film", status:"avoir" },
+  { title:"Ghost Dog", year:1999, by:"Jim Jarmusch", theme:"polar", kind:"film", status:"avoir" },
+  { title:"Les Faucons de la nuit", year:1981, by:"Bruce Malmuth", theme:"polar", kind:"film", status:"avoir" },
+
+  /* ================= MARKETING & FINANCE ================= */
+  { title:"99 Francs", year:2007, by:"Jan Kounen", theme:"finance", kind:"film", status:"avoir" },
+  { title:"Wall Street", year:1987, by:"Oliver Stone", theme:"finance", kind:"film", status:"avoir" },
+  { title:"Wall Street : L'Argent ne dort jamais", year:2010, by:"Oliver Stone", theme:"finance", kind:"film", status:"avoir" },
+  { title:"The Founder", year:2016, by:"John Lee Hancock", theme:"finance", kind:"film", status:"avoir" },
+  { title:"Billionaire Boys Club", year:2018, by:"James Cox", theme:"finance", kind:"film", status:"avoir" },
+  { title:"Mad Men", year:2007, by:"Matthew Weiner", theme:"finance", kind:"serie", status:"avoir" },
+  { title:"The Big Short", year:2015, by:"Adam McKay", theme:"finance", kind:"film", status:"avoir" },
+
+  /* ================= HISTOIRE & GUERRE ================= */
+  { title:"Imitation Game", year:2014, by:"Morten Tyldum", theme:"histoire", kind:"film", status:"avoir" },
+  { title:"Les Ailes de l'enfer", year:1997, by:"Simon West", theme:"histoire", kind:"film", status:"avoir" },
+  { title:"The East (De Oost)", year:2020, by:"Jim Taihuttu", theme:"histoire", kind:"film", status:"avoir" },
+  { title:"La Chute", year:2004, by:"Oliver Hirschbiegel", theme:"histoire", kind:"film", status:"avoir" },
+  { title:"City of Lies", year:2018, by:"Brad Furman", theme:"histoire", kind:"film", status:"avoir" },
+  { title:"1984", year:1984, by:"Michael Radford", theme:"histoire", kind:"film", status:"avoir" },
+  { title:"Nous sommes tous sur écoute", year:2016, by:"Oliver Stone", theme:"histoire", kind:"film", status:"avoir", info:"Snowden" },
+  { title:"Valkyrie", year:2008, by:"Bryan Singer", theme:"histoire", kind:"film", status:"avoir" },
+  { title:"Le Grand Voyage", year:2004, by:"Ismaël Ferroukhi", theme:"histoire", kind:"film", status:"avoir" },
+
+  /* ================= DIVERTISSEMENT ================= */
+  { title:"2 Guns", year:2013, by:"Baltasar Kormákur", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Rabat", year:2011, by:"Jim Taihuttu", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Loki", year:2021, by:"Michael Waldron", theme:"divert", kind:"serie", status:"avoir" },
+  { title:"Godzilla vs. Kong", year:2021, by:"Adam Wingard", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Into the Night", year:2020, by:"Jason George", theme:"divert", kind:"serie", status:"avoir", info:"Netflix" },
+  { title:"Le Bureau des légendes", year:2015, by:"Éric Rochant", theme:"divert", kind:"serie", status:"avoir" },
+  { title:"The Americans", year:2013, by:"Joe Weisberg", theme:"divert", kind:"serie", status:"avoir" },
+  { title:"Les Randonneurs", year:1997, by:"Philippe Harel", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Fabien", year:"", by:"Marcel Pagnol", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Midnight Express", year:1978, by:"Alan Parker", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Invasion Los Angeles", year:1988, by:"John Carpenter", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Mad Max", year:1979, by:"George Miller", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Battle Royale", year:2000, by:"Kinji Fukasaku", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Elysium", year:2013, by:"Neill Blomkamp", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Die Hard", year:1988, by:"John McTiernan", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Le Monde est à toi", year:2018, by:"Romain Gavras", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Huit et demi", year:1963, by:"Federico Fellini", theme:"divert", kind:"film", status:"avoir" },
+  { title:"État de siège", year:1972, by:"Costa-Gavras", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Interstellar", year:2014, by:"Christopher Nolan", theme:"divert", kind:"film", status:"avoir" },
+  { title:"The Getaway", year:1972, by:"Sam Peckinpah", theme:"divert", kind:"film", status:"avoir" },
+  { title:"La Bande à Baader", year:2008, by:"Uli Edel", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Inception", year:2010, by:"Christopher Nolan", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Carbone", year:2017, by:"Olivier Marchal", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Hot Boyz", year:1999, by:"Master P", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Police Story", year:1985, by:"Jackie Chan", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Once Upon a Time… in Hollywood", year:2019, by:"Quentin Tarantino", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Deadpool", year:2016, by:"Tim Miller", theme:"divert", kind:"film", status:"avoir" },
+  { title:"John Wick", year:2014, by:"Chad Stahelski", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Deep Cover", year:1992, by:"Bill Duke", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Strictly Criminal", year:2015, by:"Scott Cooper", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Misanthrope", year:2023, by:"Damián Szifron", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Max Payne", year:2008, by:"John Moore", theme:"divert", kind:"film", status:"avoir" },
+  { title:"The Gambler", year:2014, by:"Rupert Wyatt", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Speed", year:1994, by:"Jan de Bont", theme:"divert", kind:"film", status:"avoir" },
+  { title:"L'Arme Fatale", year:1987, by:"Richard Donner", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Point Break", year:1991, by:"Kathryn Bigelow", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Charm City Kings", year:2020, by:"Ángel Manuel Soto", theme:"divert", kind:"film", status:"avoir" },
+  { title:"La Grande Vadrouille", year:1966, by:"Gérard Oury", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Dude, Where's My Car?", year:2000, by:"Danny Leiner", theme:"divert", kind:"film", status:"avoir" },
+  { title:"The Big Lebowski", year:1998, by:"Joel & Ethan Coen", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Le Dîner de cons", year:1998, by:"Francis Veber", theme:"divert", kind:"film", status:"avoir" },
+  { title:"Old School", year:2003, by:"Todd Phillips", theme:"divert", kind:"film", status:"avoir" },
+
+  /* ================= YAKUZA (amorces — complète avec ta liste SensCritique) ================= */
+  { title:"Battles Without Honor and Humanity", year:1973, by:"Kinji Fukasaku", theme:"yakuza", kind:"film", status:"avoir" },
+  { title:"Sonatine", year:1993, by:"Takeshi Kitano", theme:"yakuza", kind:"film", status:"avoir" },
+  { title:"Hana-bi", year:1997, by:"Takeshi Kitano", theme:"yakuza", kind:"film", status:"avoir" },
+  { title:"Outrage", year:2010, by:"Takeshi Kitano", theme:"yakuza", kind:"film", status:"avoir" },
+
+  /* ================= ANIME ================= */
+  { title:"Samurai Jack", year:2001, by:"Genndy Tartakovsky", theme:"anime", kind:"anime", status:"avoir" },
+  { title:"Great Teacher Onizuka", year:1999, by:"Noriyuki Abe", theme:"anime", kind:"anime", status:"avoir" },
+  { title:"Mortal Kombat Legends", year:2020, by:"Ethan Spaulding", theme:"anime", kind:"anime", status:"avoir" },
+
+  /* ================= SÉRIES TV ================= */
+  { title:"Black Mirror", year:2011, by:"Charlie Brooker", theme:"series", kind:"serie", status:"avoir" },
+  { title:"The Serpent", year:2021, by:"Tom Shankland", theme:"series", kind:"serie", status:"avoir", info:"Netflix" },
+  { title:"Black Sails", year:2014, by:"Jonathan E. Steinberg", theme:"series", kind:"serie", status:"avoir" },
+  { title:"Mr. Robot", year:2015, by:"Sam Esmail", theme:"series", kind:"serie", status:"avoir" },
+  { title:"The Boys", year:2019, by:"Eric Kripke", theme:"series", kind:"serie", status:"avoir" },
+  { title:"Community", year:2009, by:"Dan Harmon", theme:"series", kind:"serie", status:"avoir" },
+  { title:"Tulsa King", year:2022, by:"Taylor Sheridan", theme:"series", kind:"serie", status:"avoir" },
+  { title:"Super Pumped", year:2022, by:"Brian Koppelman", theme:"series", kind:"serie", status:"avoir", info:"Uber" },
+  { title:"The Corner", year:2000, by:"David Simon", theme:"series", kind:"serie", status:"avoir" },
+  { title:"Oz", year:1997, by:"Tom Fontana", theme:"series", kind:"serie", status:"avoir" },
+  { title:"Les Soprano", year:1999, by:"David Chase", theme:"series", kind:"serie", status:"avoir" },
+  { title:"The Wire", year:2002, by:"David Simon", theme:"series", kind:"serie", status:"avoir" },
+  { title:"The Shield", year:2002, by:"Shawn Ryan", theme:"series", kind:"serie", status:"avoir" },
+  { title:"Breaking Bad", year:2008, by:"Vince Gilligan", theme:"series", kind:"serie", status:"avoir" },
+  { title:"Better Call Saul", year:2015, by:"Vince Gilligan", theme:"series", kind:"serie", status:"avoir" },
+  { title:"Boardwalk Empire", year:2010, by:"Terence Winter", theme:"series", kind:"serie", status:"avoir" },
+  { title:"Snowfall", year:2017, by:"John Singleton", theme:"series", kind:"serie", status:"avoir" },
+  { title:"The Underworld (Mocro Maffia)", year:"", by:"NL", theme:"series", kind:"serie", status:"avoir" },
+  { title:"Black Mafia Family", year:2021, by:"Curtis Jackson", theme:"series", kind:"serie", status:"avoir" },
+  { title:"The Last of Us", year:2023, by:"Craig Mazin", theme:"series", kind:"serie", status:"avoir" },
+  { title:"Alice in Borderland", year:2020, by:"Shinsuke Sato", theme:"series", kind:"serie", status:"avoir" },
+  { title:"Dark", year:2017, by:"Baran bo Odar", theme:"series", kind:"serie", status:"avoir" },
+  { title:"The Day of the Jackal", year:2024, by:"Ronan Bennett", theme:"series", kind:"serie", status:"avoir" }
+];
