@@ -76,6 +76,7 @@ window.FILMS = [
   { title:"Max Payne", year:2008, by:"John Moore", theme:"action", kind:"film", status:"avoir", img:"img/films/max-payne-2008.jpg" },
   { title:"Point Break", year:1991, by:"Kathryn Bigelow", theme:"action", kind:"film", status:"avoir", img:"img/films/point-break-1991.jpg" },
   { title:"Speed", year:1994, by:"Jan de Bont", theme:"action", kind:"film", status:"avoir", img:"img/films/speed-1994.jpg" },
+  { title:"Mortal Kombat Legends", year:2020, by:"Ethan Spaulding", theme:"action", kind:"film", status:"avoir", img:"img/films/mortal-kombat-legends-2020.jpg" },
   { title:"Black Sails", year:2014, by:"Jonathan E. Steinberg", theme:"action", kind:"serie", status:"avoir", img:"img/films/black-sails-2014.jpg" },
 
   /* ============ FILMS JAPONAIS ============ */
@@ -90,7 +91,6 @@ window.FILMS = [
   { title:"Samurai Jack", year:2001, by:"Genndy Tartakovsky", kind:"anime", status:"avoir", img:"img/films/samurai-jack-2001.jpg" },
   { title:"The Boondocks", year:2005, by:"Aaron McGruder", kind:"anime", status:"avoir", img:"img/films/the-boondocks-2005.jpg" },
   { title:"Great Teacher Onizuka", year:1999, by:"Noriyuki Abe", kind:"anime", status:"avoir", img:"img/films/great-teacher-onizuka-1999.jpg" },
-  { title:"Mortal Kombat Legends", year:2020, by:"Ethan Spaulding", kind:"anime", status:"avoir", img:"img/films/mortal-kombat-legends-2020.jpg" },
 
   /* ============ SCIENCE-FICTION ============ */
 { title:"Star Wars : Un nouvel espoir", year:1977, by:"George Lucas", theme:"sf", kind:"film", status:"avoir", img:"img/films/star-wars-un-nouvel-espoir-1977.jpg" },

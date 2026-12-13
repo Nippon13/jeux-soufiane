@@ -295,8 +295,11 @@ function renderNav(){
   const gbox = $("#groups");
   gbox.hidden = hideGroups;
   gbox.innerHTML = "";
+  const groupAllLabel = cfg.kinds
+    ? ({ film:"Tous les films", serie:"Toutes les séries", anime:"Tous les animés" }[state.k] || "Tous les films et séries")
+    : cfg.groupAll;
   gbox.appendChild(navBtn({
-    label:cfg.groupAll, count:scoped.length, active:state.g === "all",
+    label:groupAllLabel, count:scoped.length, active:state.g === "all",
     color:cfg.accent, ico:cfg.groupAllIco,
     onClick:() => commit({ g:"all", s:"all" })
   }));
