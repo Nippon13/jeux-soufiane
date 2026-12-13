@@ -3,101 +3,89 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ma médiathèque · Jeux, films &amp; séries</title>
-<meta name="theme-color" content="#7c3aed">
-<meta name="description" content="Ma médiathèque perso : mes jeux (PS2, PS3, PS5, PC) et mes films & séries — ce qui est en cours, ce qu'il me reste à voir, ce qui est déjà fait.">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="alternate icon" href="favicon.png">
-<link rel="apple-touch-icon" href="favicon.png">
+<title>Play Box | Mes jeux, films et séries</title>
+<meta name="theme-color" content="#11151d">
+<meta name="description" content="Ma médiathèque personnelle de jeux, films et séries. Retrouve ce qui est en cours, ce qu'il reste à voir et ce qui est terminé.">
+<link rel="icon" type="image/png" sizes="100x100" href="favicon.png?v=2">
+<link rel="apple-touch-icon" href="favicon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/library.css?v=43">
 </head>
 <body>
-<div class="bg"></div>
-<div class="grain"></div>
-
 <div class="shell">
-  <!-- ================= SIDEBAR ================= -->
-  <aside class="sidebar" data-univ="jeux">
-    <div class="brand">
-      <div class="logo">
-        <svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
-          <rect x="7" y="1" width="2" height="1" fill="#e9d5ff"/>
-          <rect x="7" y="2" width="2" height="2" fill="#a855f7"/>
-          <rect x="2" y="4" width="12" height="8" rx="1" fill="#8b5cf6"/>
-          <rect x="3" y="5" width="10" height="6" fill="#140f26"/>
-          <rect x="5" y="6" width="2" height="2" fill="#f5f3ff"/>
-          <rect x="9" y="6" width="2" height="2" fill="#f5f3ff"/>
-          <rect x="6" y="9" width="4" height="1" fill="#c084fc"/>
-          <rect x="0" y="6" width="2" height="3" fill="#7c3aed"/>
-          <rect x="14" y="6" width="2" height="3" fill="#7c3aed"/>
-        </svg>
-      </div>
-      <div>
-        <b>Ma médiathèque</b>
-        <span>Jeux · Films · Séries</span>
-      </div>
-    </div>
-
-    <div class="side-scroll">
-      <div class="s-label">🎛️ Univers</div>
-      <div class="univ" id="univ"></div>
-
-      <div class="s-label">📊 Vue d'ensemble</div>
-      <div class="stats-mini" id="stats"></div>
-
-      <div class="s-label" id="lblGroups">🎮 Plateformes</div>
-      <nav class="nav" id="groups"></nav>
-
-      <div class="sec" id="secKinds" hidden>
-        <div class="s-label">🎞️ Format</div>
-        <nav class="nav" id="kinds"></nav>
-      </div>
-
-      <div class="s-label">📌 Statut</div>
-      <nav class="nav" id="statuses"></nav>
-    </div>
-
-    <div class="side-foot">
-      <div class="global-top"><span id="globalLabel">Collection jouée</span><b id="globalPct">0%</b></div>
-      <div class="bar"><span id="globalBar" style="width:0%"></span></div>
-      <div class="hint" id="globalHint"></div>
-      <div class="hint">Survole une carte pour changer son statut 👆</div>
-      <button id="resetStatuses" class="reset" type="button" hidden>↺ Réinitialiser les statuts</button>
-    </div>
-  </aside>
-
-  <!-- ================= MAIN ================= -->
   <main class="main">
-    <div class="topbar">
-      <div>
-        <span class="crumb"><i id="crumbIco">🎮</i><span id="crumbUniv">Jeux</span> / <span id="crumbFilter">Tout</span></span>
-        <h1 id="pageTitle">Tout</h1>
-        <p class="page-sub" id="pageSub"></p>
-      </div>
+    <header class="site-header">
+      <a class="brand" href="#jeux" aria-label="Play Box, accueil">
+        <img class="brand-logo" src="assets/play-box.png?v=4" alt="Play Box, mes jeux, films et séries">
+      </a>
+      <nav class="univ" id="univ" aria-label="Bibliothèques"></nav>
       <div class="tb-right">
-        <div class="search">
+        <label class="search">
           <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-          <input id="q" type="search" placeholder="Chercher un jeu…" autocomplete="off" aria-label="Rechercher">
+          <input id="q" type="search" placeholder="Rechercher un film, une série…" autocomplete="off" aria-label="Rechercher">
           <kbd>/</kbd>
-        </div>
-        <div class="pill"><b id="shown">0</b> <span id="shownNoun">jeux</span></div>
+        </label>
+        <div class="count-pill"><b id="shown">0</b><span id="shownNoun">titres</span></div>
       </div>
+      <nav class="overview-nav" id="overviewNav" aria-label="Navigation principale"></nav>
+    </header>
+
+    <section class="page-intro">
+      <div class="page-heading">
+        <h1 id="pageTitle">Tout</h1>
+      </div>
+    </section>
+
+    <div class="collection-toolbar">
+      <button class="mobile-filter-toggle" id="mobileFilterToggle" type="button" aria-controls="sidebar" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M7 12h10m-7 6h4"/></svg>
+        <span>Filtres</span>
+      </button>
+      <nav class="status-filter" id="statuses" aria-label="Filtrer par statut"></nav>
+      <div class="summary-group">
+        <p class="page-sub" id="pageSub"></p>
+        <span class="toolbar-divider" aria-hidden="true">|</span>
+      </div>
+      <label class="sort"><span>Trier</span>
+        <select id="sortBy">
+          <option value="note" selected>Meilleure note</option>
+          <option value="titre">Titre A → Z</option><option value="titre-desc">Titre Z → A</option>
+          <option value="annee-recent">Année récente</option><option value="annee-ancien">Année ancienne</option>
+        </select>
+      </label>
     </div>
 
-    <div class="cards" id="cards"></div>
+    <div class="library-layout">
+      <aside class="sidebar" id="sidebar" data-univ="jeux" aria-label="Filtres de bibliothèque">
+        <div class="filter-head">
+          <b id="sidebarTitle">Explorer les jeux</b>
+          <button class="mobile-filter-close" id="mobileFilterClose" type="button" aria-label="Fermer les filtres">×</button>
+        </div>
+        <div class="side-scroll">
+          <div class="s-label" id="lblGroups">🎮 Consoles</div>
+          <nav class="nav" id="groups"></nav>
+          <div class="sec" id="secKinds" hidden>
+            <div class="s-label">🎞️ Format</div>
+            <nav class="nav" id="kinds"></nav>
+          </div>
+        </div>
+      </aside>
 
-    <div class="page-foot">
-      <div class="legend" id="legend"></div>
-      <span class="hint" id="footHint">Jaquettes : Steam CDN &amp; Wikipédia</span>
+      <section class="content-area" aria-label="Contenus">
+        <div class="cards" id="cards"></div>
+        <section class="overview" id="overview" hidden></section>
+      </section>
     </div>
   </main>
 </div>
 
-<script src="data/games.js"></script>
-<script src="data/films.js"></script>
-<script src="assets/app.js"></script>
+<button class="mobile-backdrop" id="mobileBackdrop" type="button" aria-label="Fermer les filtres" hidden></button>
+<div class="popover" id="popover" role="menu" aria-label="Changer le statut" hidden></div>
+
+<script src="data/games.js?v=3"></script>
+<script src="data/films.js?v=4"></script>
+<script src="assets/app.js?v=32"></script>
 </body>
 </html>
