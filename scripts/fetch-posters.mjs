@@ -48,6 +48,8 @@ const ALT = {
   "Hana-bi": ["Fireworks", 1997],
   "Mortal Kombat Legends": ["Mortal Kombat Legends: Scorpion's Revenge", 2020],
   "Mad Max": ["Mad Max", null],
+  "Le Raid": ["The Raid", 2011],
+  "Il était une fois dans l'Oued": ["Il était une fois dans l'Oued", 2005],
   "Invasion Los Angeles": ["They Live", 1988],
   "1984": ["Nineteen Eighty-Four", 1984],
   "Imitation Game": ["The Imitation Game", 2014],
@@ -122,7 +124,8 @@ const BY_ID = {
   "The East (De Oost)": "tt8639136",
   "Les Randonneurs": "tt0119981",
   "Le Grand Voyage": "tt0361670",
-  "Hot Boyz": "tt0191191"
+  "Hot Boyz": "tt0191191",
+  "Le Raid": "tt1899353"
 };
 
 async function omdb(title, year, kind) {
@@ -212,7 +215,7 @@ for (let i = 0; i < lines.length; i++) {
 
   done++;
   /* certains titres français pointent vers un autre film : on ne cherche que l'ALT */
-  const FORCE_ALT = new Set(["Réussir ou mourir"]);
+  const FORCE_ALT = new Set(["Réussir ou mourir", "Le Raid"]);
   const cands = [];
   if (!FORCE_ALT.has(title)) cands.push([title, year]);
   if (ALT[title]) cands.push(ALT[title]);

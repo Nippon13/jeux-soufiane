@@ -77,6 +77,7 @@ window.FILMS = [
   { title:"Point Break", year:1991, by:"Kathryn Bigelow", theme:"action", kind:"film", status:"avoir", img:"img/films/point-break-1991.jpg" },
   { title:"Speed", year:1994, by:"Jan de Bont", theme:"action", kind:"film", status:"avoir", img:"img/films/speed-1994.jpg" },
   { title:"Mortal Kombat Legends", year:2020, by:"Ethan Spaulding", theme:"action", kind:"film", status:"avoir", img:"img/films/mortal-kombat-legends-2020.jpg" },
+  { title:"Le Raid", year:2011, by:"Gareth Evans", theme:"action", kind:"film", status:"avoir", img:"img/films/le-raid-2011.jpg" },
   { title:"Black Sails", year:2014, by:"Jonathan E. Steinberg", theme:"action", kind:"serie", status:"avoir", img:"img/films/black-sails-2014.jpg" },
 
   /* ============ FILMS JAPONAIS ============ */
@@ -146,6 +147,7 @@ window.FILMS = [
   { title:"Le Dîner de cons", year:1998, by:"Francis Veber", theme:"humour", kind:"film", status:"avoir", img:"img/films/le-diner-de-cons-1998.jpg" },
   { title:"La Grande Vadrouille", year:1966, by:"Gérard Oury", theme:"humour", kind:"film", status:"avoir", img:"img/films/la-grande-vadrouille-1966.jpg" },
   { title:"Le Monde est à toi", year:2018, by:"Romain Gavras", theme:"humour", kind:"film", status:"avoir", img:"img/films/le-monde-est-a-toi-2018.jpg" },
+  { title:"Il était une fois dans l'Oued", year:2005, by:"Djamel Bensalah", theme:"humour", kind:"film", status:"avoir", img:"img/films/il-etait-une-fois-dans-l-oued-2005.jpg" },
   { title:"Fabien", year:"", by:"Marcel Pagnol", theme:"humour", kind:"film", status:"avoir" },
   { title:"Community", year:2009, by:"Dan Harmon", theme:"humour", kind:"serie", status:"avoir", img:"img/films/community-2009.jpg" },
 
