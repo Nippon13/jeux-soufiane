@@ -735,6 +735,55 @@ mobileFilterToggle.addEventListener("click", () => {
 $("#mobileFilterClose").addEventListener("click", closeMobileFilters);
 mobileBackdrop.addEventListener("click", closeMobileFilters);
 
+/* ---------- sauvegarde durable des statuts ---------- */
+function effectiveStatuses(){
+  const out = { jeux:{}, films:{} };
+  Object.entries(DATA).forEach(([u, arr]) => {
+    arr.forEach(it => { out[u][it.__id] = statusOf(it); });
+  });
+  return out;
+}
+
+$("#exportStatuses").addEventListener("click", () => {
+  const payload = JSON.stringify({ app:"playbox-statuts", exportedAt:new Date().toISOString(), statuts:effectiveStatuses() }, null, 2);
+  const blob = new Blob([payload], { type:"application/json" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "playbox-statuts.json";
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+});
+
+$("#importStatusesBtn").addEventListener("click", () => $("#importStatuses").click());
+$("#importStatuses").addEventListener("change", async e => {
+  const file = e.target.files[0];
+  e.target.value = "";
+  if(!file) return;
+  try {
+    const parsed = JSON.parse(await file.text());
+    const source = parsed.statuts || parsed;
+    let applied = 0;
+    Object.entries(UNIV).forEach(([u, cfg]) => {
+      const incoming = source[u] || {};
+      const known = new Set(DATA[u].map(it => it.__id));
+      Object.entries(incoming).forEach(([title, key]) => {
+        if(cfg.statuses[key] && known.has(title)){
+          overrides[u][title] = key;
+          applied++;
+        }
+      });
+    });
+    saveOverrides();
+    renderAll(false);
+    alert(applied + " statut(s) importé(s).");
+  } catch(err){
+    alert("Fichier illisible : exporte d'abord tes statuts depuis le site.");
+  }
+});
+
 $("#q").addEventListener("input", e => {
   commit({ q:e.target.value.trim() }, { push:false, animate:false });
 });

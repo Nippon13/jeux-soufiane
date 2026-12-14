@@ -208,6 +208,9 @@ h1 { margin: 0; color: #f7f8fa; font-size: clamp(30px, 2.8vw, 36px); font-weight
 .nav button.on .n { color: #f0d47a; }
 .sec[hidden] { display: none; }
 #secKinds { display: none !important; }
+.side-actions { display: flex; flex-direction: column; gap: 8px; padding: 12px 5px 2px; border-top: 1px solid var(--border-soft); }
+.side-save-btn { width: 100%; padding: 9px 10px; border: 1px solid #3b4653; border-radius: 10px; background: #202733; color: #eef1f5; font-size: 13px; font-weight: 600; text-align: center; cursor: pointer; transition: border-color .15s, background .15s; }
+.side-save-btn:hover { border-color: #697687; background: #28313f; }
 
 /* Search filters and sorting */
 .content-area { min-width: 0; }
