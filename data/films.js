@@ -127,6 +127,7 @@ window.FILMS = [
   { title:"The East (De Oost)", year:2020, by:"Jim Taihuttu", theme:"guerre", kind:"film", status:"avoir", img:"img/films/the-east-de-oost-2020.jpg" },
   { title:"La Chute", year:2004, by:"Oliver Hirschbiegel", theme:"guerre", kind:"film", status:"avoir", img:"img/films/la-chute-2004.jpg" },
   { title:"Valkyrie", year:2008, by:"Bryan Singer", theme:"guerre", kind:"film", status:"avoir", img:"img/films/valkyrie-2008.jpg" },
+  { title:"Dunkerque", year:2017, by:"Christopher Nolan", theme:"guerre", kind:"film", status:"avoir", img:"img/films/dunkerque-2017.jpg" },
   { title:"La Bande à Baader", year:2008, by:"Uli Edel", theme:"guerre", kind:"film", status:"avoir", img:"img/films/la-bande-a-baader-2008.jpg" },
 
   /* ============ FINANCE & BUSINESS ============ */
@@ -148,8 +149,22 @@ window.FILMS = [
   { title:"La Grande Vadrouille", year:1966, by:"Gérard Oury", theme:"humour", kind:"film", status:"avoir", img:"img/films/la-grande-vadrouille-1966.jpg" },
   { title:"Le Monde est à toi", year:2018, by:"Romain Gavras", theme:"humour", kind:"film", status:"avoir", img:"img/films/le-monde-est-a-toi-2018.jpg" },
   { title:"Il était une fois dans l'Oued", year:2005, by:"Djamel Bensalah", theme:"humour", kind:"film", status:"avoir", img:"img/films/il-etait-une-fois-dans-l-oued-2005.jpg" },
+  { title:"Ace Ventura, détective chiens et chats", year:1994, by:"Tom Shadyac", theme:"humour", kind:"film", status:"avoir", img:"img/films/ace-ventura-detective-chiens-et-chats-1994.jpg" },
+  { title:"Very Bad Trip", year:2009, by:"Todd Phillips", theme:"humour", kind:"film", status:"avoir", img:"img/films/very-bad-trip-2009.jpg" },
+  { title:"Very Bad Trip 2", year:2011, by:"Todd Phillips", theme:"humour", kind:"film", status:"avoir", img:"img/films/very-bad-trip-2-2011.jpg" },
+  { title:"Very Bad Trip 3", year:2013, by:"Todd Phillips", theme:"humour", kind:"film", status:"avoir", img:"img/films/very-bad-trip-3-2013.jpg" },
+  { title:"Délire Express", year:2008, by:"David Gordon Green", theme:"humour", kind:"film", status:"avoir", img:"img/films/delire-express-2008.jpg" },
+  { title:"Up in Smoke", year:1978, by:"Lou Adler", theme:"humour", kind:"film", status:"avoir", img:"img/films/up-in-smoke-1978.jpg" },
+  { title:"Cheech & Chong's Next Movie", year:1980, by:"Tommy Chong", theme:"humour", kind:"film", status:"avoir", img:"img/films/cheech-chong-s-next-movie-1980.jpg" },
+  { title:"Nice Dreams", year:1981, by:"Tommy Chong", theme:"humour", kind:"film", status:"avoir", img:"img/films/nice-dreams-1981.jpg" },
+  { title:"Things Are Tough All Over", year:1982, by:"Tommy Chong", theme:"humour", kind:"film", status:"avoir", img:"img/films/things-are-tough-all-over-1982.jpg" },
+  { title:"Cheech & Chong's Still Smokin'", year:1983, by:"Cheech Marin & Tommy Chong", theme:"humour", kind:"film", status:"avoir", img:"img/films/cheech-chong-s-still-smokin-1983.jpg" },
+  { title:"Cheech & Chong's The Corsican Brothers", year:1984, by:"Tommy Chong", theme:"humour", kind:"film", status:"avoir", img:"img/films/cheech-chong-s-the-corsican-brothers-1984.jpg" },
+  { title:"Get Out of My Room", year:1985, by:"Cheech Marin & Tommy Chong", theme:"humour", kind:"film", status:"avoir", img:"img/films/get-out-of-my-room-1985.jpg" },
+  { title:"Cheech & Chong's Animated Movie", year:2013, by:"Tommy Chong & Cheech Marin", theme:"humour", kind:"film", status:"avoir", img:"img/films/cheech-chong-s-animated-movie-2013.jpg" },
   { title:"Fabien", year:"", by:"Marcel Pagnol", theme:"humour", kind:"film", status:"avoir" },
   { title:"Community", year:2009, by:"Dan Harmon", theme:"humour", kind:"serie", status:"avoir", img:"img/films/community-2009.jpg" },
+  { title:"Weeds", year:2005, by:"Jenji Kohan", theme:"humour", kind:"serie", status:"avoir", img:"img/films/weeds-2005.jpg" },
 
   /* ============ DRAME ============ */
   { title:"8 Mile", year:2002, by:"Curtis Hanson", theme:"drame", kind:"film", status:"avoir", img:"img/films/8-mile-2002.jpg" },

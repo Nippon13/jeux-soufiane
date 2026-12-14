@@ -49,6 +49,12 @@ const ALT = {
   "Mortal Kombat Legends": ["Mortal Kombat Legends: Scorpion's Revenge", 2020],
   "Mad Max": ["Mad Max", null],
   "Le Raid": ["The Raid", 2011],
+  "Ace Ventura, détective chiens et chats": ["Ace Ventura: Pet Detective", 1994],
+  "Dunkerque": ["Dunkirk", 2017],
+  "Very Bad Trip": ["The Hangover", 2009],
+  "Very Bad Trip 2": ["The Hangover Part II", 2011],
+  "Very Bad Trip 3": ["The Hangover Part III", 2013],
+  "Délire Express": ["Pineapple Express", 2008],
   "Il était une fois dans l'Oued": ["Il était une fois dans l'Oued", 2005],
   "Invasion Los Angeles": ["They Live", 1988],
   "1984": ["Nineteen Eighty-Four", 1984],
@@ -125,7 +131,9 @@ const BY_ID = {
   "Les Randonneurs": "tt0119981",
   "Le Grand Voyage": "tt0361670",
   "Hot Boyz": "tt0191191",
-  "Le Raid": "tt1899353"
+  "Le Raid": "tt1899353",
+  "Cheech & Chong's Next Movie": "tt0080520",
+  "Cheech & Chong's Still Smokin'": "tt0086366"
 };
 
 async function omdb(title, year, kind) {
