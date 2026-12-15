@@ -2,7 +2,7 @@
    MES FILMS & SÉRIES — ajoute / modifie simplement des lignes ici.
 
    theme  : "gangster" | "rue" | "policier" | "action" | "japon" | "marvel"
-            | "sf" | "espion" | "guerre" | "finance" | "humour" | "drame"
+            | "sf" | "fantastique" | "espion" | "guerre" | "finance" | "humour" | "drame"
    kind   : "film" | "serie" | "anime"
    status : "avoir" | "encours" | "vu"
    by     : réalisateur (film) ou créateur (série)
@@ -80,6 +80,12 @@ window.FILMS = [
   { title:"Le Raid", year:2011, by:"Gareth Evans", theme:"action", kind:"film", status:"avoir", img:"img/films/le-raid-2011.jpg" },
   { title:"Black Sails", year:2014, by:"Jonathan E. Steinberg", theme:"action", kind:"serie", status:"avoir", img:"img/films/black-sails-2014.jpg" },
 
+  /* ============ MARVEL ============ */
+  { title:"Avengers", year:2012, by:"Joss Whedon", theme:"marvel", kind:"film", status:"avoir", img:"img/films/avengers-2012.jpg" },
+  { title:"Avengers : L'Ère d'Ultron", year:2015, by:"Joss Whedon", theme:"marvel", kind:"film", status:"avoir", img:"img/films/avengers-l-ere-d-ultron-2015.jpg" },
+  { title:"Avengers: Infinity War", year:2018, by:"Anthony & Joe Russo", theme:"marvel", kind:"film", status:"avoir", img:"img/films/avengers-infinity-war-2018.jpg" },
+  { title:"Avengers: Endgame", year:2019, by:"Anthony & Joe Russo", theme:"marvel", kind:"film", status:"avoir", img:"img/films/avengers-endgame-2019.jpg" },
+
   /* ============ FILMS JAPONAIS ============ */
   { title:"Battles Without Honor and Humanity", year:1973, by:"Kinji Fukasaku", theme:"japon", kind:"film", status:"avoir", img:"img/films/battles-without-honor-and-humanity-1973.jpg" },
   { title:"Sonatine", year:1993, by:"Takeshi Kitano", theme:"japon", kind:"film", status:"avoir", img:"img/films/sonatine-1993.jpg" },
@@ -112,6 +118,16 @@ window.FILMS = [
   { title:"The Last of Us", year:2023, by:"Craig Mazin", theme:"sf", kind:"serie", status:"avoir", img:"img/films/the-last-of-us-2023.jpg" },
   { title:"The Boys", year:2019, by:"Eric Kripke", theme:"sf", kind:"serie", status:"avoir", img:"img/films/the-boys-2019.jpg" },
 
+  /* ============ FANTASTIQUE ============ */
+  { title:"Harry Potter à l'école des sorciers", year:2001, by:"Chris Columbus", theme:"fantastique", kind:"film", status:"vu", img:"img/films/harry-potter-a-l-ecole-des-sorciers-2001.jpg" },
+  { title:"Harry Potter et la Chambre des secrets", year:2002, by:"Chris Columbus", theme:"fantastique", kind:"film", status:"vu", img:"img/films/harry-potter-et-la-chambre-des-secrets-2002.jpg" },
+  { title:"Harry Potter et le Prisonnier d'Azkaban", year:2004, by:"Alfonso Cuarón", theme:"fantastique", kind:"film", status:"vu", img:"img/films/harry-potter-et-le-prisonnier-d-azkaban-2004.jpg" },
+  { title:"Harry Potter et la Coupe de feu", year:2005, by:"Mike Newell", theme:"fantastique", kind:"film", status:"vu", img:"img/films/harry-potter-et-la-coupe-de-feu-2005.jpg" },
+  { title:"Harry Potter et l'Ordre du Phénix", year:2007, by:"David Yates", theme:"fantastique", kind:"film", status:"vu", img:"img/films/harry-potter-et-l-ordre-du-phenix-2007.jpg" },
+  { title:"Harry Potter et le Prince de sang-mêlé", year:2009, by:"David Yates", theme:"fantastique", kind:"film", status:"vu", img:"img/films/harry-potter-et-le-prince-de-sang-mele-2009.jpg" },
+  { title:"Harry Potter et les Reliques de la Mort, partie 1", year:2010, by:"David Yates", theme:"fantastique", kind:"film", status:"vu", img:"img/films/harry-potter-et-les-reliques-de-la-mort-partie-1-2010.jpg" },
+  { title:"Harry Potter et les Reliques de la Mort, partie 2", year:2011, by:"David Yates", theme:"fantastique", kind:"film", status:"vu", img:"img/films/harry-potter-et-les-reliques-de-la-mort-partie-2-2011.jpg" },
+
   /* ============ ESPIONNAGE & POLITIQUE ============ */
   { title:"1984", year:1984, by:"Michael Radford", theme:"espion", kind:"film", status:"avoir", img:"img/films/1984-1984.jpg" },
   { title:"Nous sommes tous sur écoute", year:2016, by:"Oliver Stone", theme:"espion", kind:"film", status:"avoir", info:"Snowden", img:"img/films/nous-sommes-tous-sur-ecoute-2016.jpg" },
@@ -129,6 +145,8 @@ window.FILMS = [
   { title:"Valkyrie", year:2008, by:"Bryan Singer", theme:"guerre", kind:"film", status:"avoir", img:"img/films/valkyrie-2008.jpg" },
   { title:"Dunkerque", year:2017, by:"Christopher Nolan", theme:"guerre", kind:"film", status:"avoir", img:"img/films/dunkerque-2017.jpg" },
   { title:"La Bande à Baader", year:2008, by:"Uli Edel", theme:"guerre", kind:"film", status:"avoir", img:"img/films/la-bande-a-baader-2008.jpg" },
+  { title:"Kingdom of Heaven", year:2005, by:"Ridley Scott", theme:"guerre", kind:"film", status:"avoir", img:"img/films/kingdom-of-heaven-2005.jpg" },
+  { title:"Napoléon", year:2023, by:"Ridley Scott", theme:"guerre", kind:"film", status:"avoir", img:"img/films/napoleon-2023.jpg" },
 
   /* ============ FINANCE & BUSINESS ============ */
   { title:"99 Francs", year:2007, by:"Jan Kounen", theme:"finance", kind:"film", status:"avoir", img:"img/films/99-francs-2007.jpg" },

@@ -22,6 +22,7 @@ const THEMES = {
   japon:    { label:"Films japonais",         nav:"Japon",      ico:"🗾", hue:250 },
   marvel:   { label:"Marvel",                  nav:"Marvel",     ico:"🦸", hue:350 },
   sf:       { label:"Science Fiction",        nav:"Science Fiction", ico:"🛸", hue:185 },
+  fantastique: { label:"Fantastique",         nav:"Fantastique", ico:"🧙", hue:320 },
   espion:   { label:"Espionnage & Politique", nav:"Espionnage", ico:"🕵️", hue:270 },
   guerre:   { label:"Guerre & Histoire",      nav:"Guerre",     ico:"🎖️", hue:55  },
   finance:  { label:"Finance & Business",     nav:"Finance",    ico:"💸", hue:145 },

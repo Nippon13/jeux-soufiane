@@ -74,7 +74,21 @@ const ALT = {
   "Le Monde est à toi": ["The World Is Yours", 2018],
   "Huit et demi": ["8½", 1963],
   "Le Grand Voyage": ["Le Grand Voyage", null],
-  "Once Upon a Time… in Hollywood": ["Once Upon a Time in Hollywood", 2019]
+  "Once Upon a Time… in Hollywood": ["Once Upon a Time in Hollywood", 2019],
+  "Kingdom of Heaven": ["Kingdom of Heaven", 2005],
+  "Napoléon": ["Napoleon", 2023],
+  "Avengers": ["The Avengers", 2012],
+  "Avengers : L'Ère d'Ultron": ["Avengers: Age of Ultron", 2015],
+  "Avengers: Infinity War": ["Avengers: Infinity War", 2018],
+  "Avengers: Endgame": ["Avengers: Endgame", 2019],
+  "Harry Potter à l'école des sorciers": ["Harry Potter and the Philosopher's Stone", 2001],
+  "Harry Potter et la Chambre des secrets": ["Harry Potter and the Chamber of Secrets", 2002],
+  "Harry Potter et le Prisonnier d'Azkaban": ["Harry Potter and the Prisoner of Azkaban", 2004],
+  "Harry Potter et la Coupe de feu": ["Harry Potter and the Goblet of Fire", 2005],
+  "Harry Potter et l'Ordre du Phénix": ["Harry Potter and the Order of the Phoenix", 2007],
+  "Harry Potter et le Prince de sang-mêlé": ["Harry Potter and the Half-Blood Prince", 2009],
+  "Harry Potter et les Reliques de la Mort, partie 1": ["Harry Potter and the Deathly Hallows: Part 1", 2010],
+  "Harry Potter et les Reliques de la Mort, partie 2": ["Harry Potter and the Deathly Hallows: Part 2", 2011]
 };
 
 /* dimensions JPEG/PNG (on ne garde que des affiches verticales) */
@@ -133,7 +147,8 @@ const BY_ID = {
   "Hot Boyz": "tt0191191",
   "Le Raid": "tt1899353",
   "Cheech & Chong's Next Movie": "tt0080520",
-  "Cheech & Chong's Still Smokin'": "tt0086366"
+  "Cheech & Chong's Still Smokin'": "tt0086366",
+  "Harry Potter à l'école des sorciers": "tt0241527"
 };
 
 async function omdb(title, year, kind) {
