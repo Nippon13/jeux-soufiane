@@ -259,6 +259,8 @@ h1 { margin: 0; color: #f7f8fa; font-size: clamp(30px, 2.8vw, 36px); font-weight
 .cbtn:hover { transform: translateY(-2px); background: #333e4b; color: #fff; }
 .cbtn svg { width: 16px; height: 16px; flex: none; }
 .cbtn.play { border-color: #fa6571; background: #e94b5b; color: #fff; }
+.cbtn.watch { border-color: #f3c64e; background: #f3c64e; color: #12161f; }
+.cbtn.watch:hover { background: #ffd76a; color: #12161f; }
 .action-icon { font-size: 14px; }
 .cbtn.play:hover { background: #ff5b6b; }
 .empty { grid-column: 1 / -1; padding: 70px 20px; border: 1px dashed #46515e; border-radius: var(--radius); color: var(--muted); text-align: center; }

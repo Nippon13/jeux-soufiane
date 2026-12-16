@@ -422,6 +422,9 @@ function card(it, i){
     : `https://www.youtube.com/results?search_query=${encodeURIComponent(it.title + " " + (isGame ? "trailer" : "bande annonce VF"))}`;
 
   const trailerLabel = isGame ? "Trailer" : "Bande-annonce";
+  const watchHref = "https://cineflix.fr/catalogue?search=" + encodeURIComponent(it.title).replace(/%20/g, "+");
+  const watchBtn = isGame ? "" : `<a class="cbtn watch" href="${esc(watchHref)}" target="_blank" rel="noopener"
+         title="Voir ${esc(it.title)} sur Cineflix" aria-label="Voir ${esc(it.title)} sur Cineflix"><span class="action-icon">👁</span><span>Voir</span></a>`;
   const actions = `<div class="cact">
       <a class="cbtn play" href="${esc(trailerHref)}" target="_blank" rel="noopener"
          title="${trailerLabel}" aria-label="${trailerLabel} de ${esc(it.title)}"><span class="action-icon">▶</span><span>${trailerLabel}</span></a>
@@ -434,6 +437,7 @@ function card(it, i){
         </svg>
         <span>Statut</span>
       </button>
+      ${watchBtn}
     </div>`;
   const imageBadges = `
       <span class="badge"><span class="be">${badgeIco}</span>${esc(badgeLabel)}</span>
