@@ -17,7 +17,8 @@ const PLATFORMS = {
 const THEMES = {
   gangster: { label:"Gangster & Mafia",       nav:"Gangster",   ico:"🕴️", hue:348 },
   rue:      { label:"Rue & Drogue",           nav:"Rue & Drogue", ico:"💊", hue:8   },
-  policier: { label:"Policier & Braquage",    nav:"Policier",   ico:"🚔", hue:215 },
+  policier: { label:"Policier",                nav:"Policier",   ico:"🚔", hue:215 },
+  braquage: { label:"Braquages",               nav:"Braquages",  ico:"💰", hue:15  },
   action:   { label:"Action & Arts martiaux", nav:"Action",     ico:"🥊", hue:35  },
   japon:    { label:"Films japonais",         nav:"Japon",      ico:"🗾", hue:250 },
   marvel:   { label:"Marvel",                  nav:"Marvel",     ico:"🦸", hue:350 },

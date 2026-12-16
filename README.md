@@ -82,7 +82,7 @@ Aucun build : ce sont des fichiers statiques, Cloudflare Pages les sert tels que
   title: "Heat",
   year: 1995,
   by: "Michael Mann",    // réalisateur (film) ou créateur (série)
-  theme: "policier",     // gangster | rue | policier | action | japon | marvel
+  theme: "policier",     // gangster | rue | policier | braquage | action | japon | marvel
                          // sf | fantastique | espion | guerre | finance | humour | drame
   kind: "film",          // film | serie | anime
   status: "avoir",       // avoir | encours | vu

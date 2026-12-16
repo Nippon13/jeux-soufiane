@@ -1,7 +1,7 @@
 /* ============================================================
    MES FILMS & SÉRIES — ajoute / modifie simplement des lignes ici.
 
-   theme  : "gangster" | "rue" | "policier" | "action" | "japon" | "marvel"
+   theme  : "gangster" | "rue" | "policier" | "braquage" | "action" | "japon" | "marvel"
             | "sf" | "fantastique" | "espion" | "guerre" | "finance" | "humour" | "drame"
    kind   : "film" | "serie" | "anime"
    status : "avoir" | "encours" | "vu"
@@ -46,20 +46,22 @@ window.FILMS = [
   { title:"Black Mafia Family", year:2021, by:"Curtis Jackson", theme:"rue", kind:"serie", status:"avoir", img:"img/films/black-mafia-family-2021.jpg" },
   { title:"The Underworld (Mocro Maffia)", year:"", by:"NL", theme:"rue", kind:"serie", status:"avoir", img:"img/films/the-underworld-mocro-maffia.jpg" },
 
-  /* ============ POLICIER & BRAQUAGE ============ */
-  { title:"Heat", year:1995, by:"Michael Mann", theme:"policier", kind:"film", status:"avoir", img:"img/films/heat-1995.jpg" },
-  { title:"Un après-midi de chien", year:1975, by:"Sidney Lumet", theme:"policier", kind:"film", status:"avoir", img:"img/films/un-apres-midi-de-chien-1975.jpg" },
+  /* ============ BRAQUAGES ============ */
+  { title:"Heat", year:1995, by:"Michael Mann", theme:"braquage", kind:"film", status:"avoir", img:"img/films/heat-1995.jpg" },
+  { title:"Un après-midi de chien", year:1975, by:"Sidney Lumet", theme:"braquage", kind:"film", status:"avoir", img:"img/films/un-apres-midi-de-chien-1975.jpg" },
+  { title:"Ocean's Eleven", year:2001, by:"Steven Soderbergh", theme:"braquage", kind:"film", status:"avoir", img:"img/films/ocean-s-eleven-2001.jpg" },
+  { title:"Ocean's Twelve", year:2004, by:"Steven Soderbergh", theme:"braquage", kind:"film", status:"avoir", img:"img/films/ocean-s-twelve-2004.jpg" },
+  { title:"Ocean's Thirteen", year:2007, by:"Steven Soderbergh", theme:"braquage", kind:"film", status:"avoir", img:"img/films/ocean-s-thirteen-2007.jpg" },
+  { title:"Reservoir Dogs", year:1992, by:"Quentin Tarantino", theme:"braquage", kind:"film", status:"avoir", img:"img/films/reservoir-dogs-1992.jpg" },
+  { title:"The Getaway", year:1972, by:"Sam Peckinpah", theme:"braquage", kind:"film", status:"avoir", img:"img/films/the-getaway-1972.jpg" },
+
+  /* ============ POLICIER ============ */
   { title:"Ronin", year:1998, by:"John Frankenheimer", theme:"policier", kind:"film", status:"avoir", img:"img/films/ronin-1998.jpg" },
-  { title:"Ocean's Eleven", year:2001, by:"Steven Soderbergh", theme:"policier", kind:"film", status:"avoir", img:"img/films/ocean-s-eleven-2001.jpg" },
-  { title:"Ocean's Twelve", year:2004, by:"Steven Soderbergh", theme:"policier", kind:"film", status:"avoir", img:"img/films/ocean-s-twelve-2004.jpg" },
-  { title:"Ocean's Thirteen", year:2007, by:"Steven Soderbergh", theme:"policier", kind:"film", status:"avoir", img:"img/films/ocean-s-thirteen-2007.jpg" },
-  { title:"Reservoir Dogs", year:1992, by:"Quentin Tarantino", theme:"policier", kind:"film", status:"avoir", img:"img/films/reservoir-dogs-1992.jpg" },
   { title:"Athena", year:2022, by:"Romain Gavras", theme:"policier", kind:"film", status:"avoir", img:"img/films/athena-2022.jpg" },
   { title:"BAC Nord", year:2020, by:"Cédric Jimenez", theme:"policier", kind:"film", status:"avoir", img:"img/films/bac-nord-2020.jpg" },
   { title:"Colors", year:1988, by:"Dennis Hopper", theme:"policier", kind:"film", status:"avoir", img:"img/films/colors-1988.jpg" },
   { title:"Deep Cover", year:1992, by:"Bill Duke", theme:"policier", kind:"film", status:"avoir", img:"img/films/deep-cover-1992.jpg" },
   { title:"Carbone", year:2017, by:"Olivier Marchal", theme:"policier", kind:"film", status:"avoir", img:"img/films/carbone-2017.jpg" },
-  { title:"The Getaway", year:1972, by:"Sam Peckinpah", theme:"policier", kind:"film", status:"avoir", img:"img/films/the-getaway-1972.jpg" },
   { title:"Les Faucons de la nuit", year:1981, by:"Bruce Malmuth", theme:"policier", kind:"film", status:"avoir", img:"img/films/les-faucons-de-la-nuit-1981.jpg" },
   { title:"The Shield", year:2002, by:"Shawn Ryan", theme:"policier", kind:"serie", status:"avoir", img:"img/films/the-shield-2002.jpg" },
   { title:"The Serpent", year:2021, by:"Tom Shankland", theme:"policier", kind:"serie", status:"avoir", info:"Netflix", img:"img/films/the-serpent-2021.jpg" },
