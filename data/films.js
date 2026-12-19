@@ -185,6 +185,7 @@ window.FILMS = [
   { title:"Fabien", year:"", by:"Marcel Pagnol", theme:"humour", kind:"film", status:"avoir" },
   { title:"Community", year:2009, by:"Dan Harmon", theme:"humour", kind:"serie", status:"avoir", img:"img/films/community-2009.jpg" },
   { title:"Weeds", year:2005, by:"Jenji Kohan", theme:"humour", kind:"serie", status:"avoir", img:"img/films/weeds-2005.jpg" },
+  { title:"Badly in Love", year:2025, by:"MEGUMI", theme:"humour", kind:"serie", status:"avoir", info:"Netflix", img:"img/films/badly-in-love-2025.jpg" },
 
   /* ============ DRAME ============ */
   { title:"8 Mile", year:2002, by:"Curtis Hanson", theme:"drame", kind:"film", status:"avoir", img:"img/films/8-mile-2002.jpg" },

@@ -148,7 +148,8 @@ const BY_ID = {
   "Le Raid": "tt1899353",
   "Cheech & Chong's Next Movie": "tt0080520",
   "Cheech & Chong's Still Smokin'": "tt0086366",
-  "Harry Potter à l'école des sorciers": "tt0241527"
+  "Harry Potter à l'école des sorciers": "tt0241527",
+  "Badly in Love": "tt35801873"
 };
 
 async function omdb(title, year, kind) {
