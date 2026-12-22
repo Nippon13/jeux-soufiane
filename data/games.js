@@ -115,11 +115,6 @@ window.GAMES = [
     img: "img/games/freekstyle.jpg"
   },
   {
-    title: "True Crime: New York City", platform: "PS2", status: "ajouer",
-    year: 2005, studio: "Luxoflux",
-    img: "img/games/true-crime-new-york-city.jpg"
-  },
-  {
     title: "Def Jam: Fight for NY", platform: "PS2", status: "ajouer",
     year: 2004, studio: "AKI Corporation",
     img: "img/games/def-jam-fight-for-ny.jpg"
@@ -133,11 +128,6 @@ window.GAMES = [
     title: "The First Templar", platform: "PS2", status: "ajouer",
     year: 2011, studio: "Haemimont Games",
     img: "img/games/the-first-templar.jpg"
-  },
-  {
-    title: "Starsky & Hutch", platform: "PC", status: "ajouer",
-    year: 2003, studio: "Mind's Eye",
-    img: "img/games/starsky-hutch.jpg"
   },
   {
     title: "Bodycam", platform: "PC", status: "ajouer",
