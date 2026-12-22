@@ -120,6 +120,11 @@ window.GAMES = [
     img: "img/games/true-crime-new-york-city.jpg"
   },
   {
+    title: "Def Jam: Fight for NY", platform: "PS2", status: "ajouer",
+    year: 2004, studio: "AKI Corporation",
+    img: "img/games/def-jam-fight-for-ny.jpg"
+  },
+  {
     title: "Metal Arms: Glitch in the System", platform: "PS2", status: "ajouer",
     year: 2003, studio: "Swingin' Ape Studios",
     img: "img/games/metal-arms-glitch-in-the-system.jpg"
