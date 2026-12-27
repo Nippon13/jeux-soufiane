@@ -88,7 +88,14 @@ const ALT = {
   "Harry Potter et l'Ordre du Phénix": ["Harry Potter and the Order of the Phoenix", 2007],
   "Harry Potter et le Prince de sang-mêlé": ["Harry Potter and the Half-Blood Prince", 2009],
   "Harry Potter et les Reliques de la Mort, partie 1": ["Harry Potter and the Deathly Hallows: Part 1", 2010],
-  "Harry Potter et les Reliques de la Mort, partie 2": ["Harry Potter and the Deathly Hallows: Part 2", 2011]
+  "Harry Potter et les Reliques de la Mort, partie 2": ["Harry Potter and the Deathly Hallows: Part 2", 2011],
+  "Les Nouvelles Mésaventures de Cliff Booth": ["The Further Mis-Adventures of Cliff Booth", 2026],
+  "La Cité des hommes": ["City of Men", 2007],
+  "Jumanji : Bienvenue dans la jungle": ["Jumanji: Welcome to the Jungle", 2017],
+  "Jumanji : Next Level": ["Jumanji: The Next Level", 2019],
+  "Jumanji : Bienvenue dans notre monde": ["Jumanji: Open World", 2026],
+  "The Mandalorian and Grogu": ["Star Wars: The Mandalorian and Grogu", 2026],
+  "Spider-Man : New Generation": ["Spider-Man: Into the Spider-Verse", 2018]
 };
 
 /* dimensions JPEG/PNG (on ne garde que des affiches verticales) */
@@ -149,7 +156,8 @@ const BY_ID = {
   "Cheech & Chong's Next Movie": "tt0080520",
   "Cheech & Chong's Still Smokin'": "tt0086366",
   "Harry Potter à l'école des sorciers": "tt0241527",
-  "Badly in Love": "tt35801873"
+  "Badly in Love": "tt35801873",
+  "La Cité de Dieu": "tt0317248"
 };
 
 async function omdb(title, year, kind) {

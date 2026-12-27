@@ -45,6 +45,8 @@ window.FILMS = [
   { title:"The Corner", year:2000, by:"David Simon", theme:"rue", kind:"serie", status:"avoir", img:"img/films/the-corner-2000.jpg" },
   { title:"Black Mafia Family", year:2021, by:"Curtis Jackson", theme:"rue", kind:"serie", status:"avoir", img:"img/films/black-mafia-family-2021.jpg" },
   { title:"The Underworld (Mocro Maffia)", year:"", by:"NL", theme:"rue", kind:"serie", status:"avoir", img:"img/films/the-underworld-mocro-maffia.jpg" },
+  { title:"La Cité de Dieu", year:2002, by:"Fernando Meirelles & Kátia Lund", theme:"rue", kind:"film", status:"avoir", img:"img/films/la-cite-de-dieu-2002.jpg" },
+  { title:"La Cité des hommes", year:2007, by:"Paulo Morelli", theme:"rue", kind:"film", status:"avoir", img:"img/films/la-cite-des-hommes-2007.jpg" },
 
   /* ============ BRAQUAGES ============ */
   { title:"Heat", year:1995, by:"Michael Mann", theme:"braquage", kind:"film", status:"avoir", img:"img/films/heat-1995.jpg" },
@@ -67,6 +69,7 @@ window.FILMS = [
   { title:"The Serpent", year:2021, by:"Tom Shankland", theme:"policier", kind:"serie", status:"avoir", info:"Netflix", img:"img/films/the-serpent-2021.jpg" },
   { title:"City of Lies", year:2018, by:"Brad Furman", theme:"policier", kind:"film", status:"avoir", img:"img/films/city-of-lies-2018.jpg" },
   { title:"Misanthrope", year:2023, by:"Damián Szifron", theme:"policier", kind:"film", status:"avoir", img:"img/films/misanthrope-2023.jpg" },
+  { title:"Prison Break", year:2005, by:"Paul Scheuring", theme:"policier", kind:"serie", status:"avoir", img:"img/films/prison-break-2005.jpg" },
 
   /* ============ ACTION & ARTS MARTIAUX ============ */
   { title:"2 Guns", year:2013, by:"Baltasar Kormákur", theme:"action", kind:"film", status:"avoir", img:"img/films/2-guns-2013.jpg" },
@@ -81,12 +84,27 @@ window.FILMS = [
   { title:"Mortal Kombat Legends", year:2020, by:"Ethan Spaulding", theme:"action", kind:"film", status:"avoir", img:"img/films/mortal-kombat-legends-2020.jpg" },
   { title:"Le Raid", year:2011, by:"Gareth Evans", theme:"action", kind:"film", status:"avoir", img:"img/films/le-raid-2011.jpg" },
   { title:"Black Sails", year:2014, by:"Jonathan E. Steinberg", theme:"action", kind:"serie", status:"avoir", img:"img/films/black-sails-2014.jpg" },
+  { title:"Mutiny", year:2026, by:"Jean-François Richet", theme:"action", kind:"film", status:"avoir", img:"img/films/mutiny-2026.jpg" },
+  { title:"Violent Night", year:2022, by:"Tommy Wirkola", theme:"action", kind:"film", status:"avoir", img:"img/films/violent-night-2022.jpg" },
+  { title:"Violent Night 2", year:2026, by:"Tommy Wirkola", theme:"action", kind:"film", status:"avoir", img:"img/films/violent-night-2-2026.jpg" },
 
   /* ============ MARVEL ============ */
   { title:"Avengers", year:2012, by:"Joss Whedon", theme:"marvel", kind:"film", status:"avoir", img:"img/films/avengers-2012.jpg" },
   { title:"Avengers : L'Ère d'Ultron", year:2015, by:"Joss Whedon", theme:"marvel", kind:"film", status:"avoir", img:"img/films/avengers-l-ere-d-ultron-2015.jpg" },
   { title:"Avengers: Infinity War", year:2018, by:"Anthony & Joe Russo", theme:"marvel", kind:"film", status:"avoir", img:"img/films/avengers-infinity-war-2018.jpg" },
   { title:"Avengers: Endgame", year:2019, by:"Anthony & Joe Russo", theme:"marvel", kind:"film", status:"avoir", img:"img/films/avengers-endgame-2019.jpg" },
+  { title:"Avengers: Doomsday", year:2026, by:"Anthony & Joe Russo", theme:"marvel", kind:"film", status:"avoir", img:"img/films/avengers-doomsday-2026.jpg" },
+  { title:"Spider-Man", year:2002, by:"Sam Raimi", theme:"marvel", kind:"film", status:"avoir", img:"img/films/spider-man-2002.jpg" },
+  { title:"Spider-Man 2", year:2004, by:"Sam Raimi", theme:"marvel", kind:"film", status:"avoir", img:"img/films/spider-man-2-2004.jpg" },
+  { title:"Spider-Man 3", year:2007, by:"Sam Raimi", theme:"marvel", kind:"film", status:"avoir", img:"img/films/spider-man-3-2007.jpg" },
+  { title:"The Amazing Spider-Man", year:2012, by:"Marc Webb", theme:"marvel", kind:"film", status:"avoir", img:"img/films/the-amazing-spider-man-2012.jpg" },
+  { title:"The Amazing Spider-Man 2", year:2014, by:"Marc Webb", theme:"marvel", kind:"film", status:"avoir", img:"img/films/the-amazing-spider-man-2-2014.jpg" },
+  { title:"Spider-Man: Homecoming", year:2017, by:"Jon Watts", theme:"marvel", kind:"film", status:"avoir", img:"img/films/spider-man-homecoming-2017.jpg" },
+  { title:"Spider-Man : New Generation", year:2018, by:"Bob Persichetti, Peter Ramsey & Rodney Rothman", theme:"marvel", kind:"film", status:"avoir", img:"img/films/spider-man-new-generation-2018.jpg" },
+  { title:"Spider-Man: Far From Home", year:2019, by:"Jon Watts", theme:"marvel", kind:"film", status:"avoir", img:"img/films/spider-man-far-from-home-2019.jpg" },
+  { title:"Spider-Man: No Way Home", year:2021, by:"Jon Watts", theme:"marvel", kind:"film", status:"avoir", img:"img/films/spider-man-no-way-home-2021.jpg" },
+  { title:"Spider-Man: Across the Spider-Verse", year:2023, by:"Joaquim Dos Santos, Kemp Powers & Justin K. Thompson", theme:"marvel", kind:"film", status:"avoir", img:"img/films/spider-man-across-the-spider-verse-2023.jpg" },
+  { title:"Spider-Man: Brand New Day", year:2026, by:"Destin Daniel Cretton", theme:"marvel", kind:"film", status:"avoir", img:"img/films/spider-man-brand-new-day-2026.jpg" },
 
   /* ============ FILMS JAPONAIS ============ */
   { title:"Battles Without Honor and Humanity", year:1973, by:"Kinji Fukasaku", theme:"japon", kind:"film", status:"avoir", img:"img/films/battles-without-honor-and-humanity-1973.jpg" },
@@ -106,6 +124,7 @@ window.FILMS = [
 { title:"L'Empire contre-attaque", year:1980, by:"Irvin Kershner", theme:"sf", kind:"film", status:"avoir", img:"img/films/l-empire-contre-attaque-1980.jpg" },
 { title:"Le Retour du Jedi", year:1983, by:"Richard Marquand", theme:"sf", kind:"film", status:"avoir", img:"img/films/le-retour-du-jedi-1983.jpg" },
 { title:"Rogue One : A Star Wars Story", year:2016, by:"Gareth Edwards", theme:"sf", kind:"film", status:"avoir", img:"img/films/rogue-one-a-star-wars-story-2016.jpg" },
+  { title:"The Mandalorian and Grogu", year:2026, by:"Jon Favreau", theme:"sf", kind:"film", status:"avoir", img:"img/films/the-mandalorian-and-grogu-2026.jpg" },
   { title:"Interstellar", year:2014, by:"Christopher Nolan", theme:"sf", kind:"film", status:"avoir", img:"img/films/interstellar-2014.jpg" },
   { title:"Inception", year:2010, by:"Christopher Nolan", theme:"sf", kind:"film", status:"avoir", img:"img/films/inception-2010.jpg" },
   { title:"Elysium", year:2013, by:"Neill Blomkamp", theme:"sf", kind:"film", status:"avoir", img:"img/films/elysium-2013.jpg" },
@@ -119,6 +138,7 @@ window.FILMS = [
   { title:"Alice in Borderland", year:2020, by:"Shinsuke Sato", theme:"sf", kind:"serie", status:"avoir", img:"img/films/alice-in-borderland-2020.jpg" },
   { title:"The Last of Us", year:2023, by:"Craig Mazin", theme:"sf", kind:"serie", status:"avoir", img:"img/films/the-last-of-us-2023.jpg" },
   { title:"The Boys", year:2019, by:"Eric Kripke", theme:"sf", kind:"serie", status:"avoir", img:"img/films/the-boys-2019.jpg" },
+  { title:"Hope", year:2026, by:"Na Hong-jin", theme:"sf", kind:"film", status:"avoir", info:"Netflix", img:"img/films/hope-2026.jpg" },
 
   /* ============ FANTASTIQUE ============ */
   { title:"Harry Potter à l'école des sorciers", year:2001, by:"Chris Columbus", theme:"fantastique", kind:"film", status:"vu", img:"img/films/harry-potter-a-l-ecole-des-sorciers-2001.jpg" },
@@ -129,6 +149,11 @@ window.FILMS = [
   { title:"Harry Potter et le Prince de sang-mêlé", year:2009, by:"David Yates", theme:"fantastique", kind:"film", status:"vu", img:"img/films/harry-potter-et-le-prince-de-sang-mele-2009.jpg" },
   { title:"Harry Potter et les Reliques de la Mort, partie 1", year:2010, by:"David Yates", theme:"fantastique", kind:"film", status:"vu", img:"img/films/harry-potter-et-les-reliques-de-la-mort-partie-1-2010.jpg" },
   { title:"Harry Potter et les Reliques de la Mort, partie 2", year:2011, by:"David Yates", theme:"fantastique", kind:"film", status:"vu", img:"img/films/harry-potter-et-les-reliques-de-la-mort-partie-2-2011.jpg" },
+  { title:"Harry Potter", year:2026, by:"Francesca Gardiner", theme:"fantastique", kind:"serie", status:"avoir", info:"HBO Max", img:"img/films/harry-potter-2026.jpg" },
+  { title:"Jumanji", year:1995, by:"Joe Johnston", theme:"fantastique", kind:"film", status:"avoir", img:"img/films/jumanji-1995.jpg" },
+  { title:"Jumanji : Bienvenue dans la jungle", year:2017, by:"Jake Kasdan", theme:"fantastique", kind:"film", status:"avoir", img:"img/films/jumanji-bienvenue-dans-la-jungle-2017.jpg" },
+  { title:"Jumanji : Next Level", year:2019, by:"Jake Kasdan", theme:"fantastique", kind:"film", status:"avoir", img:"img/films/jumanji-next-level-2019.jpg" },
+  { title:"Jumanji : Bienvenue dans notre monde", year:2026, by:"Jake Kasdan", theme:"fantastique", kind:"film", status:"avoir", img:"img/films/jumanji-bienvenue-dans-notre-monde-2026.jpg" },
 
   /* ============ ESPIONNAGE & POLITIQUE ============ */
   { title:"1984", year:1984, by:"Michael Radford", theme:"espion", kind:"film", status:"avoir", img:"img/films/1984-1984.jpg" },
@@ -195,5 +220,6 @@ window.FILMS = [
   { title:"The Gambler", year:2014, by:"Rupert Wyatt", theme:"drame", kind:"film", status:"avoir", img:"img/films/the-gambler-2014.jpg" },
   { title:"Rabat", year:2011, by:"Jim Taihuttu", theme:"drame", kind:"film", status:"avoir", img:"img/films/rabat-2011.jpg" },
   { title:"Once Upon a Time… in Hollywood", year:2019, by:"Quentin Tarantino", theme:"drame", kind:"film", status:"avoir", img:"img/films/once-upon-a-time-in-hollywood-2019.jpg" },
+  { title:"Les Nouvelles Mésaventures de Cliff Booth", year:2026, by:"David Fincher", theme:"drame", kind:"film", status:"avoir", info:"Netflix", img:"img/films/les-nouvelles-mesaventures-de-cliff-booth-2026.jpg" },
   { title:"Oz", year:1997, by:"Tom Fontana", theme:"drame", kind:"serie", status:"avoir", img:"img/films/oz-1997.jpg" },
 ];
