@@ -76,6 +76,9 @@ window.FILMS = [
   { title:"Die Hard", year:1988, by:"John McTiernan", theme:"action", kind:"film", status:"avoir", img:"img/films/die-hard-1988.jpg" },
   { title:"L'Arme Fatale", year:1987, by:"Richard Donner", theme:"action", kind:"film", status:"avoir", img:"img/films/l-arme-fatale-1987.jpg" },
   { title:"John Wick", year:2014, by:"Chad Stahelski", theme:"action", kind:"film", status:"avoir", img:"img/films/john-wick-2014.jpg" },
+  { title:"John Wick : Chapitre 2", year:2017, by:"Chad Stahelski", theme:"action", kind:"film", status:"avoir", img:"img/films/john-wick-chapitre-2-2017.jpg" },
+  { title:"John Wick : Chapitre 3 - Parabellum", year:2019, by:"Chad Stahelski", theme:"action", kind:"film", status:"avoir", img:"img/films/john-wick-chapitre-3-parabellum-2019.jpg" },
+  { title:"John Wick : Chapitre 4", year:2023, by:"Chad Stahelski", theme:"action", kind:"film", status:"avoir", img:"img/films/john-wick-chapitre-4-2023.jpg" },
   { title:"Police Story", year:1985, by:"Jackie Chan", theme:"action", kind:"film", status:"avoir", img:"img/films/police-story-1985.jpg" },
   { title:"Deadpool", year:2016, by:"Tim Miller", theme:"action", kind:"film", status:"avoir", img:"img/films/deadpool-2016.jpg" },
   { title:"Max Payne", year:2008, by:"John Moore", theme:"action", kind:"film", status:"avoir", img:"img/films/max-payne-2008.jpg" },
@@ -116,6 +119,8 @@ window.FILMS = [
   { title:"Samurai Jack", year:2001, by:"Genndy Tartakovsky", kind:"anime", status:"avoir", img:"img/films/samurai-jack-2001.jpg" },
   { title:"The Boondocks", year:2005, by:"Aaron McGruder", kind:"anime", status:"avoir", img:"img/films/the-boondocks-2005.jpg" },
   { title:"Great Teacher Onizuka", year:1999, by:"Noriyuki Abe", kind:"anime", status:"avoir", img:"img/films/great-teacher-onizuka-1999.jpg" },
+  { title:"Naruto", year:2002, by:"Hayato Date", kind:"anime", status:"avoir", img:"img/films/naruto-2002.jpg" },
+  { title:"Naruto Shippuden", year:2007, by:"Hayato Date", kind:"anime", status:"avoir", img:"img/films/naruto-shippuden-2007.jpg" },
 
   /* ============ SCIENCE-FICTION ============ */
 { title:"Star Wars : Un nouvel espoir", year:1977, by:"George Lucas", theme:"sf", kind:"film", status:"avoir", img:"img/films/star-wars-un-nouvel-espoir-1977.jpg" },

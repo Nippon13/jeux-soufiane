@@ -121,7 +121,7 @@ function setStatus(it, key){
 }
 
 /* ---------- état + routing ---------- */
-const state = { page:"lib", u:"jeux", g:"all", k:"all", s:"all", q:"", sort:"note" };
+const state = { page:"lib", u:"jeux", g:"all", k:"all", s:"all", q:"", sort:"annee-recent" };
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const hashNum = (s) => { let h = 0; for(const ch of String(s)) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return h; };
@@ -159,7 +159,7 @@ function buildHash(){
   if(state.k !== "all") p.set("k", state.k);
   if(state.s !== "all") p.set("s", state.s);
   if(state.q) p.set("q", state.q);
-  if(state.sort !== "note") p.set("o", state.sort);
+  if(state.sort !== "annee-recent") p.set("o", state.sort);
   const qs = p.toString();
   return "#" + state.u + (qs ? "?" + qs : "");
 }
@@ -186,7 +186,7 @@ function applyHash(){
   state.s = validStatus(u, s) ? s : "all";
   state.q = p.get("q") || "";
   const o = p.get("o");
-  state.sort = SORTS.includes(o) ? o : "note";
+  state.sort = SORTS.includes(o) ? o : "annee-recent";
   return true;
 }
 
@@ -740,55 +740,6 @@ mobileFilterToggle.addEventListener("click", () => {
 });
 $("#mobileFilterClose").addEventListener("click", closeMobileFilters);
 mobileBackdrop.addEventListener("click", closeMobileFilters);
-
-/* ---------- sauvegarde durable des statuts ---------- */
-function effectiveStatuses(){
-  const out = { jeux:{}, films:{} };
-  Object.entries(DATA).forEach(([u, arr]) => {
-    arr.forEach(it => { out[u][it.__id] = statusOf(it); });
-  });
-  return out;
-}
-
-$("#exportStatuses").addEventListener("click", () => {
-  const payload = JSON.stringify({ app:"playbox-statuts", exportedAt:new Date().toISOString(), statuts:effectiveStatuses() }, null, 2);
-  const blob = new Blob([payload], { type:"application/json" });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement("a");
-  a.href = url;
-  a.download = "playbox-statuts.json";
-  document.body.appendChild(a);
-  a.click();
-  a.remove();
-  setTimeout(() => URL.revokeObjectURL(url), 1000);
-});
-
-$("#importStatusesBtn").addEventListener("click", () => $("#importStatuses").click());
-$("#importStatuses").addEventListener("change", async e => {
-  const file = e.target.files[0];
-  e.target.value = "";
-  if(!file) return;
-  try {
-    const parsed = JSON.parse(await file.text());
-    const source = parsed.statuts || parsed;
-    let applied = 0;
-    Object.entries(UNIV).forEach(([u, cfg]) => {
-      const incoming = source[u] || {};
-      const known = new Set(DATA[u].map(it => it.__id));
-      Object.entries(incoming).forEach(([title, key]) => {
-        if(cfg.statuses[key] && known.has(title)){
-          overrides[u][title] = key;
-          applied++;
-        }
-      });
-    });
-    saveOverrides();
-    renderAll(false);
-    alert(applied + " statut(s) importé(s).");
-  } catch(err){
-    alert("Fichier illisible : exporte d'abord tes statuts depuis le site.");
-  }
-});
 
 $("#q").addEventListener("input", e => {
   commit({ q:e.target.value.trim() }, { push:false, animate:false });

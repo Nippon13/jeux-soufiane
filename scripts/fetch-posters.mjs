@@ -94,7 +94,10 @@ const ALT = {
   "Jumanji : Bienvenue dans la jungle": ["Jumanji: Welcome to the Jungle", 2017],
   "Jumanji : Next Level": ["Jumanji: The Next Level", 2019],
   "Jumanji : Bienvenue dans notre monde": ["Jumanji: Open World", 2026],
-  "The Mandalorian and Grogu": ["Star Wars: The Mandalorian and Grogu", 2026]
+  "The Mandalorian and Grogu": ["Star Wars: The Mandalorian and Grogu", 2026],
+  "John Wick : Chapitre 2": ["John Wick: Chapter 2", 2017],
+  "John Wick : Chapitre 3 - Parabellum": ["John Wick: Chapter 3 - Parabellum", 2019],
+  "John Wick : Chapitre 4": ["John Wick: Chapter 4", 2023]
 };
 
 /* dimensions JPEG/PNG (on ne garde que des affiches verticales) */
