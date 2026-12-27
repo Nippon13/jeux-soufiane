@@ -94,8 +94,7 @@ const ALT = {
   "Jumanji : Bienvenue dans la jungle": ["Jumanji: Welcome to the Jungle", 2017],
   "Jumanji : Next Level": ["Jumanji: The Next Level", 2019],
   "Jumanji : Bienvenue dans notre monde": ["Jumanji: Open World", 2026],
-  "The Mandalorian and Grogu": ["Star Wars: The Mandalorian and Grogu", 2026],
-  "Spider-Man : New Generation": ["Spider-Man: Into the Spider-Verse", 2018]
+  "The Mandalorian and Grogu": ["Star Wars: The Mandalorian and Grogu", 2026]
 };
 
 /* dimensions JPEG/PNG (on ne garde que des affiches verticales) */

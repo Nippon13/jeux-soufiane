@@ -100,10 +100,8 @@ window.FILMS = [
   { title:"The Amazing Spider-Man", year:2012, by:"Marc Webb", theme:"marvel", kind:"film", status:"avoir", img:"img/films/the-amazing-spider-man-2012.jpg" },
   { title:"The Amazing Spider-Man 2", year:2014, by:"Marc Webb", theme:"marvel", kind:"film", status:"avoir", img:"img/films/the-amazing-spider-man-2-2014.jpg" },
   { title:"Spider-Man: Homecoming", year:2017, by:"Jon Watts", theme:"marvel", kind:"film", status:"avoir", img:"img/films/spider-man-homecoming-2017.jpg" },
-  { title:"Spider-Man : New Generation", year:2018, by:"Bob Persichetti, Peter Ramsey & Rodney Rothman", theme:"marvel", kind:"film", status:"avoir", img:"img/films/spider-man-new-generation-2018.jpg" },
   { title:"Spider-Man: Far From Home", year:2019, by:"Jon Watts", theme:"marvel", kind:"film", status:"avoir", img:"img/films/spider-man-far-from-home-2019.jpg" },
   { title:"Spider-Man: No Way Home", year:2021, by:"Jon Watts", theme:"marvel", kind:"film", status:"avoir", img:"img/films/spider-man-no-way-home-2021.jpg" },
-  { title:"Spider-Man: Across the Spider-Verse", year:2023, by:"Joaquim Dos Santos, Kemp Powers & Justin K. Thompson", theme:"marvel", kind:"film", status:"avoir", img:"img/films/spider-man-across-the-spider-verse-2023.jpg" },
   { title:"Spider-Man: Brand New Day", year:2026, by:"Destin Daniel Cretton", theme:"marvel", kind:"film", status:"avoir", img:"img/films/spider-man-brand-new-day-2026.jpg" },
 
   /* ============ FILMS JAPONAIS ============ */
